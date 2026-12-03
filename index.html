@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Пять букв</title>
+<link rel="icon" type="image/svg+xml" href="img/icon.svg">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css">
+<script defer src="js/words.js"></script>
+<script defer src="js/game.js"></script>
+</head>
+<body>
+<div id="app">
+  <header>
+    <div class="hl"><button class="hbtn" id="helpBtn" aria-label="Как играть"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.4a2.5 2.5 0 1 1 3.6 2.2c-.7.4-1.2 1-1.2 1.8M12 17h.01"/></svg></button><button class="hbtn" id="statsBtn" aria-label="Статистика"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20v-8M12 20V5M19 20v-5"/></svg></button></div>
+    <h1>Пять букв</h1>
+    <div class="hl"><button class="wallet" id="walletBtn"><i class="coin" aria-hidden="true"></i><span id="coins"></span></button><button class="hbtn" id="setBtn" aria-label="Настройки"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg></button></div>
+  </header>
+  <div class="modes"><div class="seg" role="group" aria-label="Режим игры"><button class="tab" id="tabDaily">Слово дня</button><button class="tab" id="tabRandom">Случайное</button></div><button class="ghost" id="newBtn">Новая игра</button></div>
+  <div id="info"><span id="infoL"></span><span id="infoR"></span></div>
+  <div class="stage"><div id="board" class="grid" role="grid" aria-label="Игровое поле"></div></div>
+  <div id="hintbar"><span id="known"></span><button class="ghost" id="hintBtn">Подсказка</button></div>
+  <div id="kb"></div>
+</div>
+<div id="toasts" aria-live="polite"></div>
+<div id="sr" class="sr" aria-live="polite"></div>
+<div id="modal" class="modal" hidden>
+  <div class="card" role="dialog" aria-modal="true" aria-labelledby="mt">
+    <h2 id="mt"></h2><div id="mb"></div><button id="mbtn"></button>
+  </div>
+</div>
+
+</body>
+</html>
